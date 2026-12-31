@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027 — From Raj ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fireworksCanvas"></canvas>
+
+  <!-- Intro Surprise Overlay -->
+  <div id="introOverlay" class="intro-overlay">
+    <div class="intro-card">
+      <div class="gift-icon">🎁</div>
+      <p class="intro-tag">A Special Surprise</p>
+      <h1>Raj ne aapke liye kuch khaas bheja hai</h1>
+      <p class="intro-sub">Neeche tap karke apna New Year wish dekhiye</p>
+      <button id="openBtn" class="btn-gold">Open Wish ✨</button>
+    </div>
+  </div>
+
+  <!-- Main Celebration Card -->
+  <main id="mainContent" class="container hidden">
+    <section class="card">
+      <span class="badge">✨ WELCOME 2027 ✨</span>
+
+      <h1 class="script-title">Happy New Year</h1>
+      <div class="year-text">2027</div>
+
+      <!-- Personal Message from Raj -->
+      <div class="message-box">
+        <p>
+          Naya saal aapki zindagi mein dher saari khushiyan, acchi sehat, kamyabi aur sukoon lekar aaye.
+          Purani saari tension peeche chhod kar, 2027 ki shuruwat ek nayi muskaan aur naye sapnon ke saath kijiye!
+        </p>
+        <p class="signature">— Warm wishes, <strong>Raj</strong> ❤️</p>
+      </div>
+
+      <!-- Interactive 2027 Blessing Box -->
+      <div class="blessing-box">
+        <p class="blessing-title">Aapke liye 2027 ki khaas dua:</p>
+        <p id="blessingText" class="blessing-text">
+          ✨ Is saal aapke saare ruke hue kaam poore hon aur har din kuch naya seekhne ko mile!
+        </p>
+        <button id="nextBlessingBtn" class="btn-outline">Aur Ek Blessing Dekho 🔄</button>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="actions">
+        <button id="fireworkBtn" class="btn-gold">🎆 Launch Fireworks</button>
+        <button id="copyLinkBtn" class="btn-outline">🔗 Copy Link</button>
+      </div>
+
+      <p class="tap-hint">Tip: Screen pe kahin bhi tap karke fireworks chalayein ✨</p>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Link copy ho gaya!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
